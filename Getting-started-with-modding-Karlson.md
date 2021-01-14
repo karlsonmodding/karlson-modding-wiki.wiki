@@ -18,3 +18,6 @@ Now all you have to do is to drag this DLL file into your Mods folder located in
 
 ### And now what ?
 Now you can just run the game normally, a console will pop up meaning the mod loader is correctly installed. If you look closely you will be able to see loaded mods after you run the game.
+
+## Creating my own mod ?
+- WIP
