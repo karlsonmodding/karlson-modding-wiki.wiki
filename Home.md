@@ -4,12 +4,13 @@ Before starting, I want to say that the wiki is a work in progress, it means it 
 
 Table of content:
 
-- Getting started with modding Karlson
-  - What is a Karlson mod?
-  - How can I use mods for the game ?
-    - Installing MelonLoader
-    - Using a mod
-  - Creating my own mod ?
+- [Getting started with modding Karlson](https://github.com/karlsonmodding/karlson-modding-wiki/wiki/Getting-started-with-modding-Karlson)
+  - [What is a Karlson mod?](https://github.com/karlsonmodding/karlson-modding-wiki/wiki/Getting-started-with-modding-Karlson#what-is-a-karlson-mod)
+  - [How can I use mods for the game ?](https://github.com/karlsonmodding/karlson-modding-wiki/wiki/Getting-started-with-modding-Karlson#how-can-i-use-mods-for-the-game-)
+    - [Installing MelonLoader](https://github.com/karlsonmodding/karlson-modding-wiki/wiki/Getting-started-with-modding-Karlson#installing-melonloader)
+    - [Using a mod](https://github.com/karlsonmodding/karlson-modding-wiki/wiki/Getting-started-with-modding-Karlson#using-a-mod)
+    - [And now what ?](https://github.com/karlsonmodding/karlson-modding-wiki/wiki/Getting-started-with-modding-Karlson#and-now-what-)
+  - [Creating my own mod ?](https://github.com/karlsonmodding/karlson-modding-wiki/wiki/Getting-started-with-modding-Karlson#creating-my-own-mod-)
 
 - Getting started with making your own Karlson mods
   - Prerequisites
