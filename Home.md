@@ -12,18 +12,18 @@ Table of content:
     - [And now what ?](https://github.com/karlsonmodding/karlson-modding-wiki/wiki/Getting-started-with-modding-Karlson#and-now-what-)
   - [Creating my own mod ?](https://github.com/karlsonmodding/karlson-modding-wiki/wiki/Getting-started-with-modding-Karlson#creating-my-own-mod-)
 
-- Getting started with making your own Karlson mods
-  - Prerequisites
-  - How to properly setup your IDE  
-    - Installing Visual Studio
-    - Installing the needed components
-  - Making the mod project
-    - How to properly setup the project
-      - Choosing the right .NET version
-      - Referencing the files you need
-    - Coding !
-      - The Karlson modding documentation
-      - Actually starting
-        - Making a simple mod
+- [Getting started with making your own Karlson mods](https://github.com/karlsonmodding/karlson-modding-wiki/wiki/Getting-started-with-making-your-own-Karlson-mods)
+  - [Prerequisites](https://github.com/karlsonmodding/karlson-modding-wiki/wiki/Getting-started-with-making-your-own-Karlson-mods#prerequisites)
+  - [How to properly setup your IDE](https://github.com/karlsonmodding/karlson-modding-wiki/wiki/Getting-started-with-making-your-own-Karlson-mods#how-to-properly-setup-your-ide)
+    - [Installing Visual Studio](https://github.com/karlsonmodding/karlson-modding-wiki/wiki/Getting-started-with-making-your-own-Karlson-mods#installing-visual-studio)
+    - [Installing the needed components](https://github.com/karlsonmodding/karlson-modding-wiki/wiki/Getting-started-with-making-your-own-Karlson-mods#installing-the-needed-components)
+  - [Making the mod project](https://github.com/karlsonmodding/karlson-modding-wiki/wiki/Getting-started-with-making-your-own-Karlson-mods#making-the-mod-project)
+    - [How to properly setup the project](https://github.com/karlsonmodding/karlson-modding-wiki/wiki/Getting-started-with-making-your-own-Karlson-mods#how-to-properly-setup-the-project)
+      - [Choosing the right .NET version](https://github.com/karlsonmodding/karlson-modding-wiki/wiki/Getting-started-with-making-your-own-Karlson-mods#choosing-the-right-net-version)
+      - [Referencing the files you need](https://github.com/karlsonmodding/karlson-modding-wiki/wiki/Getting-started-with-making-your-own-Karlson-mods#referencing-the-files-you-need)
+    - [Coding !](https://github.com/karlsonmodding/karlson-modding-wiki/wiki/Getting-started-with-making-your-own-Karlson-mods#coding-)
+      - [The Karlson modding documentation](https://github.com/karlsonmodding/karlson-modding-wiki/wiki/Getting-started-with-making-your-own-Karlson-mods#the-karlson-modding-documentation)
+      - [Actually starting](https://github.com/karlsonmodding/karlson-modding-wiki/wiki/Getting-started-with-making-your-own-Karlson-mods#actually-starting)
+        - [Making a simple mod](https://github.com/karlsonmodding/karlson-modding-wiki/wiki/Getting-started-with-making-your-own-Karlson-mods#making-a-simple-mod)
         - A little challenge
         - And now what ?
