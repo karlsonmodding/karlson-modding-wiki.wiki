@@ -5,7 +5,7 @@ A Karlson mod is a file that you can add into your game and that will modify the
 ### Installing MelonLoader
 To actually be able to mod the game, we are using something called MelonLoader. MelonLoader is an universal Unity Mod Loader, fortunately it works for Karlson.
 
-To install MelonLoader go to their official [website](https://melonwiki.xyz/#/?id=automated-installation). If you clicked the link you can see the `Automated installation` part being shown. From there click the link the download the `MelonLoader.Installer.exe` file.
+To install MelonLoader go to their official [website](https://melonwiki.xyz/#/?id=automated-installation). If you clicked the link you can see the `Automated installation` part being shown. From there click the link then download the `MelonLoader.Installer.exe` file.
 
 When it's finished downloading you can open the installer. Now it will ask you the game executable path, just click `Select` and then go into your Karlson game folder (example: `C:\Users\Xiloe\Desktop\Karlson`), you should see a `Karlson.exe` file. Select that file and click `Install` now wait until the loader finished installing and it should say `Successfully installed`.
 
