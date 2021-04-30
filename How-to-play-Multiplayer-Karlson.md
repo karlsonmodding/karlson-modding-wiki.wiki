@@ -5,7 +5,7 @@ Hey, quick guide on how to install KarlsonMP in it's current state. All the stuf
 
 2) Remove these files from your game, "version.dll", "NOTICE.txt", "MelonLoader"(Folder), "Mods"(Folder)
 
-3) Download [MelonLoader.x64.CI zip file](https://cdn.discordapp.com/attachments/798648792555061248/836308201304752178/MelonLoader.x64.CI.zip).
+3) Download [MelonLoader 0.3.1 archive](https://cdn.discordapp.com/attachments/837364698949091328/837370417487413338/0.3.1.zip).
 
 4) Extract the files from the archive into your karlson folder
 
