@@ -11,7 +11,7 @@ Hey, quick guide on how to install KarlsonMP in it's current state. All the stuf
 
 5) Launch the game, then close it, a "Mods" folder have appeared.
 
-6) Put the [DLL file](https://cdn.discordapp.com/attachments/798648792555061248/836309840926081054/KarlsonMP.dll) in this folder (the file is subject to be updated a lot of times, refer to the discord for the latest one)
+6) Put the [DLL file](http://api.xiloe.fr/karlson/download/version-1.0.2.dll) in this folder (the file is subject to be updated a lot of times, refer to the discord for the latest one)
 
 7) Start the game, you should see something at the bottom
 
